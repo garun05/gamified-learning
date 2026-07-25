@@ -1,73 +1,104 @@
-# Welcome to your Lovable project
+# 🎓 Gamified Learning
 
-## Project info
+An AI-powered learning platform that transforms PDF documents into interactive questions and answers, making learning more engaging and effective.
 
-**URL**: https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID
 
-## How can I edit this code?
+## 📖 About the Project
 
-There are several ways of editing your application.
+Gamified Learning is a final-year B.Tech Information Technology project developed to simplify learning from PDF documents. The application extracts content from uploaded PDFs and generates interactive question-and-answer sessions to improve understanding and knowledge retention.
 
-**Use Lovable**
 
-Simply visit the [Lovable Project](https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID) and start prompting.
+## ✨ Features
 
-Changes made via Lovable will be committed automatically to this repo.
+- 📄 Upload PDF documents
+- 🤖 AI-generated Questions & Answers
+- 🎯 Interactive learning experience
+- 💻 Simple and user-friendly interface
+- 📱 Responsive design
 
-**Use your preferred IDE**
 
-If you want to work locally using your own IDE, you can clone this repo and push changes. Pushed changes will also be reflected in Lovable.
+## 🛠️ Technologies Used
 
-The only requirement is having Node.js & npm installed - [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating)
+- HTML
+- CSS
+- TypeScript
+- React
+- Vite
+- Tailwind CSS
 
-Follow these steps:
 
-```sh
-# Step 1: Clone the repository using the project's Git URL.
-git clone <YOUR_GIT_URL>
+## 🚀 Getting Started
 
-# Step 2: Navigate to the project directory.
-cd <YOUR_PROJECT_NAME>
+### Clone the repository
 
-# Step 3: Install the necessary dependencies.
-npm i
+```bash
+git clone https://github.com/garun05/gamified-learning.git
+```
 
-# Step 4: Start the development server with auto-reloading and an instant preview.
+### Navigate to the project folder
+
+```bash
+cd gamified-learning
+```
+
+### Install dependencies
+
+```bash
+npm install
+```
+
+### Run the project
+
+```bash
 npm run dev
 ```
 
-**Edit a file directly in GitHub**
 
-- Navigate to the desired file(s).
-- Click the "Edit" button (pencil icon) at the top right of the file view.
-- Make your changes and commit the changes.
+## 📂 Project Structure
 
-**Use GitHub Codespaces**
+```
+src/
+├── components/
+├── pages/
+├── hooks/
+├── utils/
+├── lib/
+└── App.tsx
+```
 
-- Navigate to the main page of your repository.
-- Click on the "Code" button (green button) near the top right.
-- Select the "Codespaces" tab.
-- Click on "New codespace" to launch a new Codespace environment.
-- Edit files directly within the Codespace and commit and push your changes once you're done.
+## 👨‍💻 My Contribution
 
-## What technologies are used for this project?
+I contributed to the project by working on:
 
-This project is built with:
+- HTML page development
+- CSS styling and UI improvements
+- Frontend page design
+- Presentation preparation
+- Project documentation
 
-- Vite
-- TypeScript
-- React
-- shadcn-ui
-- Tailwind CSS
 
-## How can I deploy this project?
+## 🎯 Future Enhancements
 
-Simply open [Lovable](https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID) and click on Share -> Publish.
+- AI-powered quiz generation
+- Progress tracking
+- Achievement badges
+- User authentication
+- Performance analytics
 
-## Can I connect a custom domain to my Lovable project?
 
-Yes, you can!
+## 👨‍🎓 Academic Project
 
-To connect a domain, navigate to Project > Settings > Domains and click Connect Domain.
+This project was developed as part of my Bachelor of Technology (B.Tech) in Information Technology.
 
-Read more here: [Setting up a custom domain](https://docs.lovable.dev/features/custom-domain#custom-domain)
+
+## 📧 Contact
+
+**Arun G**
+
+GitHub: https://github.com/garun05
+
+LinkedIn: https://www.linkedin.com/in/garun05
+
+---
+
+⭐ If you like this project, consider giving it a star!
